@@ -223,7 +223,6 @@ function gnomeMeta() {
 	depends+=(
 		"decoder"
 		"epiphany-portable"
-		"dialect"
 		"curtail"
 		"wildcard"
 		"resources"
@@ -430,8 +429,6 @@ function package_moeOS-git(){
 		"lsb-release-moe"
 		"bc"
 		"paru"
-		'bat'
-		'glxinfo'
 		'networkmanager'
 		'modemmanager'
 		'usb_modeswitch'
@@ -451,7 +448,6 @@ function package_moeOS-git(){
 		'base-devel'
 		'paru'
 		'sbctl'
-		'clash-meta'
 		'snapper'
 		"sudo"
 		
@@ -470,7 +466,6 @@ function package_moeOS-git(){
 		"sane-airscan"
 		
 		'linux-firmware-whence'
-		"go-yq"
 		'nftables'
 		'iptables-nft'
 		"diffutils"
