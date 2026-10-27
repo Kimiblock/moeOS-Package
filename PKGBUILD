@@ -303,6 +303,9 @@ function gnomeMeta() {
 		"xdg-user-dirs-gtk"
 		"fragments"
 		"gnome-builder"
+
+		# PPPoE
+		nm-connection-editor
 	)
 	conflicts+=(
 		"fcitx5-gtk"
