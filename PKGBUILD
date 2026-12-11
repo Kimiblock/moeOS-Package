@@ -274,7 +274,6 @@ function gnomeMeta() {
 		"gnome-session"
 		"gnome-settings-daemon"
 		"gnome-shell"
-		"gnome-software"
 		"gnome-system-monitor"
 		"gnome-text-editor"
 		"gnome-tour"
