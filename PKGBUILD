@@ -1,6 +1,6 @@
 # Maintainer: Kimiblock Moe
 pkgname=("moeOS-git" "lsb-release-moe" "nvidia-prime-moe" "moe-multimedia-meta" "moe-fonts-meta" "moe-input-method" "moe-desktop-meta")
-pkgver=r2346.41f2ce1
+pkgver=r2348.50e844e
 epoch=1
 pkgrel=1
 pkgdesc="moeOS Configurations"
@@ -99,7 +99,6 @@ function package_moe-multimedia-meta(){
 		'gst-plugin-va'
 		'yt-dlp'
 		'python-mutagen'
-		"wl-clipboard"
 	)
 	optdepends+=("lib32-pipewire")
 	conflicts=("moe-mpv-modern")
