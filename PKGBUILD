@@ -1,6 +1,6 @@
 # Maintainer: Kimiblock Moe
 pkgname=("moeOS-git" "lsb-release-moe" "nvidia-prime-moe" "moe-multimedia-meta" "moe-fonts-meta" "moe-input-method" "moe-desktop-meta")
-pkgver=r2348.50e844e
+pkgver=r2357.4c93ebb
 epoch=1
 pkgrel=1
 pkgdesc="moeOS Configurations"
@@ -204,7 +204,6 @@ function package_moe-desktop-meta(){
 		"dosfstools"
 
 		"7zip" # Conflits p7zip
-		#"zju-connect-bin"
 		"intel-lpmd"
 	)
 	conflicts+=("appmenu-gtk-module")
@@ -417,8 +416,6 @@ function package_moeOS-git(){
 	'etc/moeOS-clash-meta/env.conf'
 	'etc/moeOS-clash-meta/merge.yaml'
 	'etc/default/moeOS-sing.env'
-	"etc/default/seconnect"
-	'etc/moeOS-seconnect/config.toml'
 	)
 	depends=(
 		"moe-input-method"
