@@ -506,7 +506,6 @@ function copyFiles(){
 	_info "Copying files"
 	cp -r "${srcdir}"/moeOS.config/usr "${pkgdir}"
 	cp -r "${srcdir}"/moeOS.config/etc "${pkgdir}"
-	cp -r "${srcdir}"/moeOS.config/var "${pkgdir}"
 	_info "Done copying files"
 }
 
