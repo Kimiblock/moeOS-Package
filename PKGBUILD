@@ -187,7 +187,6 @@ function package_moe-desktop-meta(){
 		"iio-sensor-proxy"
 		"thunderbird-portable"
 		"snotify"
-		"flatpak"
 		"orca"
 		"espeak-ng"
 
